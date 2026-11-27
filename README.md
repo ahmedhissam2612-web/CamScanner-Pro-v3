@@ -53,11 +53,9 @@ Run the application:
 👨‍💻 Author
 Ahmed Hossam Abou Elazm
 
-GitHub: @ahmedhissam2612-web
+    GitHub: @ahmedhissam2612-web
 
-LinkedIn: Ahmed Abou Elazm
+    LinkedIn: Ahmed Abou Elazm
 
 
 
-جهزتلك كل الملفات والنصوص المطلوبة لمشروع **
-```
