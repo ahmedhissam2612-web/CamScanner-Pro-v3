@@ -137,6 +137,8 @@ CamScanner-Pro-v3/
 ## 👨‍💻 Author & Connect
 
 **Ahmed Hossam Abou Elazm**
+- **LinkedIn:** [Ahmed Abou Elazm](https://www.linkedin.com/in/ahmed-abou-elazm-b24a4235b)
+- **GitHub:** [@ahmedhissam2612-web](https://github.com/ahmedhissam2612-web)
 
 *Computer Science & Artificial Intelligence Student — KSIU*
 
