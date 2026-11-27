@@ -53,10 +53,15 @@ Run the application:
 👨‍💻 Author
 Ahmed Hossam Abou Elazm
 
- GitHub: @ahmedhissam2612-web
+ GitHub: @ahmedhissam2612-web 
+ https://github.com/ahmedhissam2612-web
+                                
+ LinkedIn: Ahmed Abou Elazm  
+https://www.linkedin.com/in/ahmed-abou-elazm-b24a4235b
 
- LinkedIn: Ahmed Abou Elazm
+<img width="1915" height="975" alt="image" src="https://github.com/user-attachments/assets/55bd0151-99fe-44ec-9dd6-26e4c502796d" />
 
+<img width="1911" height="980" alt="image" src="https://github.com/user-attachments/assets/d6c93517-fae1-45ca-b90d-33f1b65ead0f" />
 
 
 
