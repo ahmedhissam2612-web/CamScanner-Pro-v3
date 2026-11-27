@@ -38,11 +38,21 @@ A full-featured desktop document digitization and image processing suite built w
    git clone [https://github.com/ahmedhissam2612-web/CamScanner-Pro-v3.git](https://github.com/ahmedhissam2612-web/CamScanner-Pro-v3.git)
    cd CamScanner-Pro-v3
 
-   Install dependencies:
+  Install dependencies:
 
-   pip install -r requirements.txt
+    pip install -r requirements.txt
 (Optional: Install Tesseract OCR on your system to enable text extraction).
 
 Run the application:
-python camSanner.py
+
+    python camSanner.py
+
+👨‍💻 Author
+Ahmed Hossam Abou Elazm
+
+GitHub: @ahmedhissam2612-web
+
+LinkedIn: Ahmed Abou Elazm
+
+
 
