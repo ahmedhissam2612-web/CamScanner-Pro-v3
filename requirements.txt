@@ -1,0 +1,7 @@
+numpy
+opencv-python
+Pillow
+reportlab
+tkinterdnd2
+pytesseract
+pyzbar
